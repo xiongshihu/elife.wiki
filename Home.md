@@ -1,2 +1,2 @@
 发布 ehome-chat
-https://github.com/xiongshihu/elife/wiki/发布ehome-chat%C2%A0
+https://github.com/xiongshihu/elife/blob/master/youtosee/deploy-ehome-chat.md
